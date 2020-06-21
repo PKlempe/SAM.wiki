@@ -15,12 +15,16 @@ For Commits and Pull Requests, we should make sure that branches for features an
 
 <feature/bugfix>/<issuenumber>-<descriptive-text-in-snakecase>
 For example: 
+
 feature/3-added-text-to-speech-support
+
 bugfix/25-removed-error-where-bot-becomes-skynet
 
 For commits the only requirement is, that the message begins with the issue number and a colon. 
-For example
+For example:
+
 "3: Did some stuff" 
+
 "25: Hope this stuff works now" 
 
 (TODO: Code Coverage, Lint checks, etc. preventing the merge?)
