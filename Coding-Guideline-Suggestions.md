@@ -11,20 +11,20 @@ Defined APIs (also internal, like the public methods a module provides to anothe
 
 In the development process all developers and their opinion are to be respected equally, irrespective of their position, general experience and relation or position in this project. The only exception is, if a developer can prove to reasonable satisfaction that he has a more extensive knowledge regarding the issue. 
 
-For Commits and Pull Requests, we should make sure that branches for features and bugs should begin with the issue number, as well as all commits regarding this issue. Recommended Structure for branches:
+For Commits and Pull Requests, we should make sure that branches for features and bugs should begin with a hashtag followed by the issue number, as well as all commits regarding this issue. Recommended Structure for branches:
 
 <feature/bugfix>/<issuenumber>-<descriptive-text-in-snakecase>
 For example: 
 ```
-feature/3-added-text-to-speech-support
+feature/#3-added-text-to-speech-support
 
-bugfix/25-removed-error-where-bot-becomes-skynet
+bugfix/#25-removed-error-where-bot-becomes-skynet
 ```
 For commits the only requirement is, that the message begins with the issue number and a colon. 
 For example:
 ```
-"3: Did some stuff" 
+"#3: Did some stuff" 
 
-"25: Hope this stuff works now" 
+"#25: Hope this stuff works now" 
 ```
 (TODO: Code Coverage, Lint checks, etc. preventing the merge?)
