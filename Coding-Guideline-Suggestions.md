@@ -27,4 +27,10 @@ For example:
 
 "#25: Hope this stuff works now" 
 ```
-(TODO: Code Coverage, Lint checks, etc. preventing the merge?)
+
+After each push and each creation of a PR three checks are run
+1. pylint on all non-test-files
+2. mypy on all files
+3. pytest on all tests
+
+If any of these fails, meaning any test fails or pylint or mypy find an error, then the PR is prevented until this is fixed. 
