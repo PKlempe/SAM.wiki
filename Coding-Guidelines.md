@@ -1,4 +1,4 @@
-# General Rules
+## General Rules
 * Codestyle conforms to [PEP-8 Official Python Style Guide](https://www.python.org/dev/peps/pep-0008/). 
 * Methods that are a part of a module API or any other type of contract, or just methods that have a high complexity, will be documented using docstrings and ideally type annotations. 
 * Code should always be checked by linters ([Pylint](https://www.pylint.org/), [MyPy](http://mypy-lang.org/)) to find errors early.
@@ -9,7 +9,7 @@
 
 In the development process all developers and their opinion are to be respected equally, irrespective of their position, general experience and relation or position in this project. The only exception is, if a developer can prove to reasonable satisfaction that he has a more extensive knowledge regarding the issue. 
 
-# Branches, Commits & Pull requests
+## Branches, Commits & Pull requests
 We should make sure that the names of branches begin with the type of improvement followed by a hashtag with the corresponding issue number and divided by a regular slash. For Commits and Pull Requests, only the second part with the issue number is relevant.
 
 Recommended Structure for branches:
