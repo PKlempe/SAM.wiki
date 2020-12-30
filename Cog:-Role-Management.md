@@ -6,7 +6,7 @@ A cog containing commands regarding the role management of the server. Most of t
 
 | Usage                     | Example             | Description                                                                |
 |---------------------------|---------------------|----------------------------------------------------------------------------|
-| module&#160;\<abbreviation\>&#160;... | !module MG1 THI PR1 | Assignes/Removes the corresponding module roles for the specified courses. |
+| module&#160;\<abbreviation\>&#160;... | !module&#160;MG1&#160;THI&#160;PR1 | Assignes/Removes the corresponding module roles for the specified courses. |
 
 
 ## Server Owner Commands
