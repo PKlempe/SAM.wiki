@@ -1,4 +1,4 @@
-A cog containing commands regarding the moderation of the server. Most of them can only be used by the moderators except for some exceptions specified below.
+A cog containing commands regarding the role management of the server. Most of them can only be used by the server owner or his moderators except for some exceptions specified below.
 
 ## User Commands
 > **Hint:**
