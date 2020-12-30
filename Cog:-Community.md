@@ -1,4 +1,4 @@
-A cog containing commands regarding features for our community which can help them to socialize.
+A cog containing commands regarding features for our community which can help them socialize.
 
 ## Commands
 > **Hint:**
